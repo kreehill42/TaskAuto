@@ -1,0 +1,71 @@
+# Name: Korben Reehill
+# Date: 9/28/2025
+# NSSA220 - Task Automation
+# ICE4 - LOOPS & CONDITIONALS
+# Professor Griebel
+
+----------------ACTIVITY 1----------------
+# File: name_reversal.sh
+# Name: Korben Reehill
+# Date: 9/28/2025
+# NSSA220 - Task Automation
+# Professor Griebel
+
+#!/bin.bash
+if [ $# -lt 2 ]
+then
+	echo 'name_reversal.sh: usage name_reversal <first_name> <last_name>'
+	exit 1
+fi
+if [ $# -gt 2 ]
+then
+	echo 'Error: more than two command line arguments provided. Terminating...'
+	exit 1
+fi
+
+echo "Greetings, $2, $1!"
+exit 0
+
+----------------ACTIVITY 2----------------
+# File while_test_100.sh
+# Name: Korben Reehill
+# Date: 9/28/25
+# NSSA220 - Task Automation
+# Professor Griebel
+
+#!/bin/bash
+# A while loop that generates random numbers
+
+i=1
+a=101
+
+while [ $a -gt 100 ]
+do
+	a=$RANDOM
+	echo "Random number $i: $a"
+	(( i++ ))
+done
+
+echo "It took $i attempts to generate a number less than 100"
+exit 0
+
+----------------ACTIVITY 3----------------
+
+# File while_test_time.sh
+# Name: Korben Reehill
+# Date: 9/28/25
+# NSSA220 - Task Automation
+# Professor Griebel
+
+#!/bin/bash
+
+i=0
+SECONDS=0
+while [ $SECONDS -lt 1 ]
+do
+	a=$RANDOM
+	(( i++ ))
+done
+echo "This script generated $i numbers in one second."
+
+exit 0
